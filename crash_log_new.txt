@@ -1,0 +1,31 @@
+--------- beginning of crash
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: FATAL EXCEPTION: main
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: Process: com.example.cookease, PID: 5765
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: java.lang.RuntimeException: Unable to start activity ComponentInfo{com.example.cookease/com.example.cookease.activities.MainActivity}
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4496)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4699)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:224)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:133)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:103)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:80)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2961)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:132)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.os.Looper.dispatchMessage(Looper.java:333)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:263)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:367)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:9287)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:566)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: Caused by: java.lang.IllegalStateException: Activity com.example.cookease.activities.MainActivity@e3b5a1b does not have an ActionBar set via setSupportActionBar()
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at androidx.navigation.ui.ActionBarOnDestinationChangedListener.setTitle(ActionBarOnDestinationChangedListener.kt:40)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at androidx.navigation.ui.AbstractAppBarOnDestinationChangedListener.onDestinationChanged(AbstractAppBarOnDestinationChangedListener.kt:65)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at androidx.navigation.NavController.addOnDestinationChangedListener(NavController.kt:423)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at androidx.navigation.ui.NavigationUI.setupActionBarWithNavController(NavigationUI.kt:297)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at androidx.navigation.ui.ActivityKt.setupActionBarWithNavController(Activity.kt:76)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at com.example.cookease.activities.MainActivity.onCreate(MainActivity.kt:36)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9306)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9284)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1541)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4480)
+03-15 13:08:41.026  5765  5765 E AndroidRuntime: 	... 14 more
